@@ -1,0 +1,73 @@
+body {
+    margin: 0;
+    font-family: Tahoma, Arial;
+    background-image: url("R\(44\).jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: white;
+    direction: ltr;
+    text-align: center;
+}
+
+.overlay {
+    background: rgba(0,0,0,0.7);
+    min-height: 100vh;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    background: rgba(0,0,0,0.8);
+}
+
+.lang {
+    margin-top: 10px;
+}
+
+.lang a {
+    color: gold;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 30px;
+    margin: 10px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 10px;
+    text-align: center;
+}
+
+h2 {
+    color: gold;
+}
+
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.product {
+    width: 200px;
+    padding: 20px;
+    background: rgba(0,0,0,0.7);
+    text-align: center;
+    border-radius: 10px;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.product:hover {
+    background: gold;
+    color: black;
+}
+
+footer {
+    background: black;
+    text-align: center;
+    padding: 30px;
+    color: #aaa;
+}
